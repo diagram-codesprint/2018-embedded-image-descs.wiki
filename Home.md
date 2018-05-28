@@ -1,1 +1,1 @@
-Here is the [slack channel](https://diagram2018codesprint.slack.com/messages/CAQHTU201) for this repo
+Here is the [slack channel](https://diagram2018codesprint.slack.com/messages/CAXABJARZ) for this repo
